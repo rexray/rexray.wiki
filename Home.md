@@ -7,4 +7,4 @@ See the issues filed with a [roadmap](https://github.com/emccode/rexray/labels/r
 
 Milestone|Target Date|Goals
 ---------|-----------|-----
-0.2|08/28/2015|
+0.2|08/28/2015|[Release 0.2](https://github.com/emccode/rexray/wiki/Release-0.2)
