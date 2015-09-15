@@ -48,6 +48,6 @@ Releases
 ========
 
 Milestone|Maintainer|Target Date|Goals
----------|-----------|-----
+---------|-----------|-----|----
 0.2|@akutz|09/30/2015|[Release 0.2](https://github.com/emccode/rexray/wiki/Release-0.2)
 0.3|@akutz||
