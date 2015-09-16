@@ -17,5 +17,5 @@ Maintainers
 
 Name|Github User
 -----|-----
-Andrew Kutz|github.com/akutz
-Clint Kitson|github.com/clintonskitson
+Andrew Kutz|[@akutz](https://github.com/akutz)
+Clint Kitson|[@clintonskitson](https://github.com/clintonskitson)
