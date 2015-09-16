@@ -4,4 +4,5 @@ Releases
 
 Information
 -------
+- [Home](https://github.com/emccode/rexray/wiki)
 - [Releases](https://github.com/emccode/rexray/wiki/Release-Information)
