@@ -2,6 +2,7 @@ REX-Ray 0.2
 ===
 
 - Responsible OSS Project
+  - Simple install `curl -sSL https://dl.bintray.com/emccode/rexray/install | sh -`
   - Release tags are now being used to signify stable builds
   - Travis-CI is responsible for doing Continuous Integration upon checkin of code
   - Bin/RPM/Deb artifact distribution is taking place from Travis-CI upon propery builds and the existence of specific tags
