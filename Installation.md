@@ -10,9 +10,9 @@ There are also pre-built binaries at the following locations:
 
 Repository | Version     | Description
 ---------- | ----------- | -----------
-[unstable](https://dl.bintray.com/emccode/rexray/unstable) | [ ![Download](https://api.bintray.com/packages/emccode/rexray/unstable/images/download.svg) ](https://dl.bintray.com/emccode/rexray/unstable/latest/) &nbsp;&nbsp;&nbsp;&nbsp;| The most up-to-date, bleeding-edge, and often unstable REX-Ray binaries.
-[staged](https://dl.bintray.com/emccode/rexray/staged) | [ ![Download](https://api.bintray.com/packages/emccode/rexray/staged/images/download.svg) ](https://dl.bintray.com/emccode/rexray/staged/latest/) &nbsp;&nbsp;&nbsp;&nbsp;| The most up-to-date, release candidate REX-Ray binaries.
-[stable](https://dl.bintray.com/emccode/rexray/stable)   | [ ![Download](https://api.bintray.com/packages/emccode/rexray/stable/images/download.svg) ](https://dl.bintray.com/emccode/rexray/stable/latest/) &nbsp;&nbsp;&nbsp;&nbsp;| The most up-to-date, stable REX-Ray binaries.
+[unstable](https://dl.bintray.com/emccode/rexray/unstable) | <a href='https://bintray.com/emccode/rexray/unstable/_latestVersion'><img src='https://api.bintray.com/packages/emccode/rexray/unstable/images/download.svg'></a> | The most up-to-date, bleeding-edge, and often unstable REX-Ray binaries.
+[staged](https://dl.bintray.com/emccode/rexray/staged) | <a href='https://bintray.com/emccode/rexray/staged/_latestVersion'><img src='https://api.bintray.com/packages/emccode/rexray/staged/images/download.svg'></a> | The most up-to-date, release candidate REX-Ray binaries.
+[stable](https://dl.bintray.com/emccode/rexray/stable)   | <a href='https://bintray.com/emccode/rexray/stable/_latestVersion'><img src='https://api.bintray.com/packages/emccode/rexray/stable/images/download.svg'></a> | The most up-to-date, stable REX-Ray binaries.
 
 # Build and install from source
 `REX-Ray` is also fairly simple to build from source, especially if you have `Docker` installed:
