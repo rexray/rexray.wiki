@@ -22,3 +22,4 @@ REX-Ray 0.2
  - Volume options include IOPS, volume type, size, create volume from volume/snapshot
  - There is now an Administrative API that will allow `REX-Ray` to be managed remotely
  - Installation of the `REX-Ray` service is easily done through `rexray service install` irrespective of init software of `SystemV` or `SystemD`.
+ - CoreOS simple install support
