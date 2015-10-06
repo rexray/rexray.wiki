@@ -30,6 +30,6 @@ The project is leveraging [Travis-CI](https://travis-ci.org/emccode/rexray) for 
 
 Artifacts
 =========
-Artifacts are available in two main locations and installed via numerous methods.  You can find them at the releases page at [Github](https://github.com/emccode/rexray/releases), in addition to [Bintray](https://bintray.com/akutz/generic/rexray/view).
+Artifacts are available in two main locations and installed via numerous methods.  You can find them at the releases page at [Github](https://github.com/emccode/rexray/releases), in addition to [Bintray](https://bintray.com/emccode/rexray).
 
 
