@@ -5,7 +5,8 @@ Releases
 
 Milestone|Maintainer|Target Date|Goals
 ---------|-----------|-----|----
-[rexray-0.3.1](https://github.com/emccode/rexray/issues?q=milestone%3A0.3.1)|@akutz||
+[rexray-0.4.0](https://github.com/emccode/rexray/issues?q=milestone%3A0.4.0)|@akutz|1/28/2016|[Releas 0.4.0]
+[rexray-0.3.1](https://github.com/emccode/rexray/issues?q=milestone%3A0.3.1)|@akutz|12/28/2015|[Releas 0.3.1]
 [rexray-0.3.0](https://github.com/emccode/rexray/issues?q=milestone%3A0.3.0)|@akutz|11/28/2015|[Release 0.3](https://github.com/emccode/rexray/wiki/Release-0.3)
 [rexray-0.2.1](https://github.com/emccode/rexray/issues?q=milestone%3A0.2.1)|@akutz|10/06/2015|[Release 0.2](https://github.com/emccode/rexray/wiki/Release-0.2)
 [rexray-0.2.0](https://github.com/emccode/rexray/issues?q=milestone%3A0.2.0)|@akutz|09/30/2015|[Release 0.2](https://github.com/emccode/rexray/wiki/Release-0.2)
