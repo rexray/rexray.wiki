@@ -1,5 +1,5 @@
 General
 -------
-- [Home](https://github.com/emccode/rexray/wiki)
-- [Documentation Updates](https://github.com/emccode/rexray/wiki/Documentation-Updates)
-- [Release Information](https://github.com/emccode/rexray/wiki/Release-Information)
+- [Home](https://github.com/codedellemc/rexray/wiki)
+- [Documentation](https://github.com/codedellemc/rexray/wiki/Documentation)
+- [Release Information](https://github.com/codedellemc/rexray/wiki/Release-Information)
