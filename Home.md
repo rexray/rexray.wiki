@@ -8,10 +8,6 @@ Releases
 ========
 Please see the project's [Releases](https://github.com/codedellemc/rexray/releases) page.
 
-Documentation
-=============
-Please see the project's [Documentation](http://rexray.readthedocs.io) site.
-
 Maintainers
 ===========
 
