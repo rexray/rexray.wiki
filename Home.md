@@ -1,12 +1,12 @@
-`REX-Ray` strives to be a responsible OSS project.  The project and the EMC {code} team is committed to embracing the community to develop the project in all aspects.  We hold ourselves at a very high standard in terms of transparency and visibility of the project.  If you have questions relating to the project, please either post [Github Issues](https://github.com/emccode/rexray/issues), join our Slack channel available by signup through [community.emc.com](https://community.emccode.com) and post questions into `#project-rexray`, or reach out to the maintainers directly.
+REX-Ray strives to be a responsible OSS project.  The project and the {code} by Dell EMC team is committed to embracing the community to develop the project in all aspects.  We hold ourselves at a very high standard in terms of transparency and visibility of the project.  If you have questions relating to the project, please either post [Github Issues](https://github.com/codedellemc/rexray/issues), join our [Slack channel](https://community.emccode.com) and post questions into `#project-rexray`, or reach out to the maintainers directly.
 
 Releases
 ========
-See the [milestones](https://github.com/emccode/rexray/milestones).
+See the [milestones](https://github.com/codedellemc/rexray/milestones).
 
 Roadmap
 ========
-See the issues filed with a [roadmap](https://github.com/emccode/rexray/labels/roadmap) label.
+See the issues filed with a [roadmap](https://github.com/emccode/codedellemc/labels/roadmap) label.
 
 Maintainers
 ===========
