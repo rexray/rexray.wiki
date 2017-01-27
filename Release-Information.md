@@ -18,8 +18,8 @@ Type|Description
 0|Major
 1|Minor
 2|Patch
-rc3|Release
-4|Commits after release
+rc3|Release candidate 3
+4|Commits after last tagged release
 dirty|Whether binary is built with uncommitted code
 
 
