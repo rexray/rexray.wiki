@@ -15,3 +15,4 @@ Name|Github User
 -----|-----
 Andrew Kutz|[@akutz](https://github.com/akutz)
 Travis Rhoden|[@codenrhoden](https://github.com/codenrhoden)
+Clint Kitson|[@clintkitson](https://github.com/clintkitson)
